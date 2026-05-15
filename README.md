@@ -1,7 +1,7 @@
-# Recipe Cloud
+# Screen Manager
 
 ## Overview
-Recipe management and meal planning application.
+Multi-display productivity management tool.
 
 ## Features
 - User-friendly interface
@@ -11,8 +11,8 @@ Recipe management and meal planning application.
 
 ## Installation
 ```bash
-git clone https://github.com/username/recipe-cloud.git
-cd recipe-cloud
+git clone https://github.com/username/screen-manager.git
+cd screen-manager
 ```
 
 ## Usage
